@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 1</title>
+</head>
+<body>
+    <script>
+        // var produto = ['Sabão', 'Detergente', 'Água Sanitária', 'Amaciante'];
+        // const valorProduto = [5.25, 3.50, 7.50, 9];
+        // let qntdVendas = [10, 12, 8, 9];
+        // let soma = 0;
+        // let total = 0;
+        // let maior = Math.max(...qntdVendas);
+        // let menor = Math.min(...qntdVendas);
+
+        // for (let i = 0; i < valorProduto.length; i++) {
+        //     total += valorProduto[i] * qntdVendas[i];
+        // }
+
+        // //O total dos valores vendidos
+        // alert("O valor total das vendas dessa semana foi de R$"+ total.toFixed(2));
+        // //A média diária
+        // alert("A média diária das vendas foi de R$"+ (total/7).toFixed(2) + " por dia")
+        // //O maior e o menor valor de venda
+        // alert("A maior quantidade de vendas foi " + maior + " vendas e a menor foi de " + menor + " vendas")
+
+        let produto = [];
+        let valorProduto = [];
+        let qntdVendas = [];
+        let total = 0;
+
+        let qtd = Number(prompt("Quantos produtos deseja cadastrar?"));
+
+        for (let i = 0; i < qtd; i++) {
+            let nome = prompt(`Informe o nome do produto ${i + 1}:`);
+            let valor = Number(prompt(`Informe o valor de ${nome}:`));
+            let quantidade = Number(prompt(`Informe a quantidade vendida de ${nome}:`));
+
+            produto.push(nome);
+            valorProduto.push(valor);
+            qntdVendas.push(quantidade);
+        }
+
+        for (let i = 0; i < qtd; i++) {
+            total += valorProduto[i] * qntdVendas[i];
+        }
+
+        let maior = Math.max(...qntdVendas);
+        let menor = Math.min(...qntdVendas);
+
+        alert("Produtos cadastrados: " + produto.join(", "));
+        alert("O valor total das vendas dessa semana foi de R$ " + total.toFixed(2));
+        alert("A média diária das vendas foi de R$ " + (total / 7).toFixed(2) + " por dia");
+        alert("A maior quantidade de vendas foi " + maior + " unidades e a menor foi " + menor + " unidades");
+
+    </script>
+</body>
+</html>

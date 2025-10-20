@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 2</title>
+</head>
+<body>
+    <script>
+        const fila = [];
+
+        let quantidade = Number(prompt("Quantas pessoas você quer adicionar na fila?"));
+
+        for (let i = 0; i < quantidade; i++) {
+            let nome = prompt(`Informe o nome da ${i + 1}ª pessoa:`);
+            fila.push(nome);
+        }
+
+        alert("Fila atual: " + fila.join(", "));
+
+        fila.push(prompt("Informe o nome do próximo da fila: "));
+
+        alert(fila[0] + " saiu da fila");
+        fila.shift();
+
+        alert("Nova fila: " + fila.join(", "));
+
+    </script>
+</body>
+</html>
